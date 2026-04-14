@@ -1,4 +1,4 @@
 {
   "ReleasesApi": "https://api.github.com/repos/MopsLand/MopsLandPacks/releases",
-  "RawConfigUrl": "https://raw.githubusercontent.com/MopsLand/MopsLandPacks/main/github-links.json"
+  "RawConfigUrl": "https://raw.githubusercontent.com/MopsLand/MopsLandPacks/refs/heads/main/github-links.json"
 }
